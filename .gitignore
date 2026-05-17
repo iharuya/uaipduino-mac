@@ -1,0 +1,5 @@
+.cache
+main.elf
+main.bin
+generated_ch32v003.ld
+compile_commands.json

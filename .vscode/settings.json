@@ -1,0 +1,7 @@
+{
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "C_Cpp.formatting": "disabled",
+    "clangd.arguments": [
+        "--query-driver=/opt/homebrew/bin/riscv64-unknown-elf-gcc"
+    ]
+}
