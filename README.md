@@ -16,12 +16,13 @@
     - `brew tap riscv-software-src/riscv`
     - `brew install riscv-tools` (時間がかかる)
     - `brew test riscv-tools` (念のためこれが成功するのを確認する)
-    - `brew install pkg-config libusb`
+- `brew install pkg-config libusb`
 - `git submodule update --init`
 - `make -C external/ch32fun/minichlink`
 - VSCodeに`llvm-vs-code-extensions.vscode-clangd`をインストール
 - `brew install bear`
 - `make clean && bear -- make`
+- (VSCode再起動でLSPが動くはず)
 
 ## Lチカのための配線
 
