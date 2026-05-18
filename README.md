@@ -1,6 +1,6 @@
 # UIAPduino CH32V003 Mac
 
-[ch32fun](https://github.com/cnlohr/ch32fun)とシンプルな `Makefile` のみでMacで[UAIPDuino](https://www.uiap.jp/uiapduino/pro-micro/ch32v003/v1dot4)開発をスタートする環境
+[ch32fun](https://github.com/cnlohr/ch32fun)とシンプルな `Makefile` のみでMacで[UIAPDuino](https://www.uiap.jp/uiapduino/pro-micro/ch32v003/v1dot4)開発をスタートする環境
 
 [シームレススイッチ](https://www.uiap.jp/uiapduino/pro-micro/ch32v003/v1dot4#seamless-switch)あり
 
